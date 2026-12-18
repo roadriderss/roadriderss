@@ -1,7 +1,7 @@
-# 🛸 ROAD SANCHEZ — MULTIVERSE DEVELOPER
+# 🛸 ROAD RIDER'S — MULTIVERSE DEVELOPER
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:97CE4C,50:00B5CC,100:44281D&height=220&section=header&text=ROAD%20SANCHEZ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%7C%20MULTIVERSE%20ENGINEER&descSize=14&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:97CE4C,50:00B5CC,100:44281D&height=220&section=header&text=ROAD%20RIDER%27S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%7C%20MULTIVERSE%20ENGINEER&descSize=14&descAlignY=58" width="100%" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 # 🧪 01. THE SCIENTIST BEHIND THE PORTAL
 
-**Hey, I'm Road Sanchez.**
+**Hey, I'm Road Rider's.**
 
 Independent developer, infrastructure enthusiast and creator of digital ecosystems.
 
@@ -195,7 +195,7 @@ Technologies powering the experiments.
 
 ---
 
-# 🛰️ 04. THE CITadel — ENGINEERING PROTOCOLS
+# 🛰️ 04. THE CITADEL — ENGINEERING PROTOCOLS
 
 Every dimension requires a reliable infrastructure.
 
@@ -261,5 +261,5 @@ Need to contact the scientist?
   <br/>
   <sub>Exploring dimensions. Building systems. Breaking boundaries.</sub>
   <br/><br/>
-  <sub>© 2026 Road Sanchez · All dimensions reserved.</sub>
+  <sub>© 2026 Road Rider's · All dimensions reserved.</sub>
 </p>
