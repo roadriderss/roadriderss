@@ -1,165 +1,161 @@
 # Road Sanchez
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&text=ROAD%20SANCHEZ&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20PROJECT%20BUILDER&descAlignY=70&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0d1117&text=ROAD%20SANCHEZ&fontColor=ffffff&fontSize=52&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20INDEPENDENT%20PROJECTS&descAlignY=67&descSize=13" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/roadsanchez">
-    <img src="https://img.shields.io/badge/GitHub-roadsanchez-181717?style=flat-square&logo=github" />
-  </a>
-  <a href="https://omnicorestudio.netlify.app/">
-    <img src="https://img.shields.io/badge/Studio-OmniCore-6D55CC?style=flat-square" />
-  </a>
-  <a href="https://omnihive.fr/">
-    <img src="https://img.shields.io/badge/Product-OmniHive-F0B429?style=flat-square" />
-  </a>
+  <a href="https://github.com/roadsanchez"><img src="https://img.shields.io/badge/GitHub-Road%20Sanchez-161b22?style=flat-square&logo=github" /></a>
+  <a href="https://omnicorestudio.netlify.app/"><img src="https://img.shields.io/badge/Studio-OmniCore-6e56cf?style=flat-square" /></a>
+  <a href="https://horizonmp.eu/"><img src="https://img.shields.io/badge/Project-HorizonMP-238636?style=flat-square" /></a>
 </p>
 
 <p align="center">
-  <strong>Building software, engineering ecosystems and turning ideas into production-ready products.</strong>
+  <samp>Independent developer building software, platforms and digital ecosystems.</samp>
 </p>
 
 ---
 
-## `01` — Profile
+## Overview
 
-I'm a developer focused on designing, building and maintaining independent software projects.
+I'm an independent developer working on software products, web platforms, automation systems and digital infrastructure.
 
-My work covers several areas of software engineering, including backend development, web applications, APIs, automation, infrastructure and multiplayer networking.
+My work spans multiple domains, from Discord applications and backend engineering to multiplayer networking, trucking platforms and game modding.
 
-Rather than focusing on isolated applications, I enjoy building complete ecosystems: interconnected services, administration platforms, automated systems and products designed to evolve over time.
+I enjoy building complete systems: designing their architecture, developing their core functionality, integrating services and maintaining the infrastructure behind them.
 
-Currently working across several independent projects under different identities and development environments.
-
-**Areas of focus**
-- Backend engineering & API development
-- Web application architecture
-- Discord application development
-- Infrastructure & self-hosting
-- Automation & system integration
-- Multiplayer networking & synchronization
-- Performance and bandwidth optimization
+Currently developing and maintaining several independent projects under the **OmniCore** and **Horizon** ecosystems.
 
 ---
 
-## `02` — Projects & Ecosystems
+## Projects
 
-A selection of products, platforms and development initiatives.
+A collection of independent projects, products and communities.
 
-### OmniCore Studio
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Independent Software Development Studio**
+### 01 / OmniHive
 
-[omnicorestudio.netlify.app](https://omnicorestudio.netlify.app/)
+**Discord Security & Moderation**
 
-The development studio behind the OmniHive ecosystem.
+A Discord protection and moderation platform focused on server security, intelligent detection and automated community management.
 
-OmniCore Studio focuses on designing, developing, testing and deploying reliable software products, with an emphasis on Discord applications, automation and community-oriented solutions.
-
-| Initiative | Description |
-|---|---|
-| OmniHive | Main production product |
-| OmniLab | Internal development and testing environment |
-| OmniVtc | Virtual trucking community ecosystem |
-
----
-
-### OmniHive
-
-**Discord Security & Moderation Platform**
+- Anti-raid / Anti-nuke
+- Anti-spam protection
+- Account detection
+- Advanced moderation
+- Security monitoring
 
 [Website](https://omnihive.fr/) · [Documentation](https://omnihive.fr/docs) · [Discord](https://discord.gg/kzGvxDPWzH)
 
-A Discord security and moderation solution designed to protect communities through automated monitoring, intelligent detection and advanced moderation systems.
+</td>
+<td width="50%" valign="top">
 
-- Anti-raid, anti-nuke and anti-spam protection
-- Account and suspicious activity detection
-- Advanced moderation and audit logs
-- Twitch integration and automated notifications
-- Centralized security and administration tools
+### 02 / OmniLab
 
----
+**Development & Testing Laboratory**
 
-### OmniLab
+The experimental environment behind the OmniCore Studio ecosystem.
 
-**Development & Testing Environment**
+Used for development, testing, validation and experimentation before production deployment.
 
-An internal laboratory within OmniCore Studio, dedicated to experimentation, development, validation and testing before production deployment.
+- Feature development
+- Testing environments
+- Integration validation
+- Quality assurance
+- Technical experimentation
 
-The goal is to maintain a structured development process and improve product reliability.
+[OmniCore Studio](https://omnicorestudio.netlify.app/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### OmniVtc
+### 03 / RoadMods
 
-**Virtual Trucking Community Ecosystem**
+**Euro Truck Simulator 2 Modding**
 
-[Website](https://omnivtc.omnihive.fr/) · [Discord](https://discord.gg/UjHndF87Eh)
+A modding project focused on creating, modifying and developing content for Euro Truck Simulator 2.
 
-A Discord application and set of tools designed for virtual trucking communities, particularly around Euro Truck Simulator 2 and American Truck Simulator.
+- Truck customization
+- 3D modelling
+- Vehicle configurations
+- Accessories and components
+- SCS game assets and formats
 
-- Multilingual support
-- External API integrations
-- Community automation
-- Trucking information and utilities
-- Discord ecosystem integrations
+</td>
+<td width="50%" valign="top">
 
----
+### 04 / HorizonMP
 
-### Horizon Dispatch
+**Euro Truck Simulator 2 Multiplayer**
 
-**Trucking Operations & Dispatch Platform**
+An independent multiplayer platform designed to bring a complete online experience to Euro Truck Simulator 2.
 
-[HDispatch](https://hdispatch.eu/)
-
-A project focused on digital tools and services for the virtual trucking and dispatch ecosystem.
-
-The broader ecosystem includes initiatives such as:
-
-- Horizon Network
-- Universal Driver Passport
-- Horizon Connect
-- Event Team Marketplace
-- Convoy Operations
-- Shared Contracts
-- Cross-platform Event Sync
-- Embeddable widgets
-
-The objective is to create an interconnected environment rather than a collection of isolated tools.
-
----
-
-### HorizonMP
-
-**Euro Truck Simulator 2 Multiplayer Platform**
+- Real-time player synchronization
+- Multiplayer networking
+- Dedicated server infrastructure
+- Player and vehicle management
+- VTC and event systems
+- Network performance optimization
 
 [Website](https://horizonmp.eu/) · [GitHub](https://github.com/roadsanchez/HorizonMP)
 
-An independent multiplayer project aiming to deliver a complete online experience for Euro Truck Simulator 2.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Built around dedicated infrastructure, real-time synchronization and community management.
+### 05 / HorizonDispatch
 
-**Core development areas**
-- Multiplayer networking and player synchronization
-- Dedicated game server architecture
-- Real-time vehicle visibility and state synchronization
-- Server browser and player management
-- Community, VTC and event systems
-- Staff tools and administration
-- Network traffic and bandwidth optimization
-- Scalable backend architecture
+**Trucking & Dispatch Ecosystem**
+
+A digital platform focused on trucking operations, dispatch management and connected services.
+
+- Dispatch management
+- Driver-oriented services
+- Community integrations
+- Transport ecosystem
+- Connected tools and services
+
+[Website](https://hdispatch.eu/)
+
+</td>
+<td width="50%" valign="top">
+
+### 06 / Dutch Horizon Club
+
+**Virtual Trucking Company**
+
+A virtual trucking community operating in the Euro Truck Simulator 2 ecosystem.
+
+Focused on community building, convoy organization and virtual transport operations.
+
+- Convoy organization
+- Community management
+- Virtual trucking
+- Driver coordination
+- Community events
+
+[Website](https://dhclub.eu/)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## `03` — Technical Stack
+## Technology
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,ejs,mongodb,mysql,discord,linux,docker,git,github,cloudflare,nginx,redis,proxmox,blender&perline=9" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,ejs,mongodb,mysql,redis,discord,linux,docker,nginx,cloudflare,proxmox,git,github,vscode,blender&perline=9" />
 </p>
 
-| Domain | Technologies |
-|---|---|
+| Category | Stack |
+|:--|:--|
 | Languages | JavaScript, HTML, CSS |
 | Runtime | Node.js |
 | Backend | REST APIs, Discord.js |
@@ -168,33 +164,28 @@ Built around dedicated infrastructure, real-time synchronization and community m
 | Infrastructure | Linux, Docker, Proxmox |
 | Networking | TCP, UDP, HTTP |
 | Deployment | Cloudflare, Nginx |
-| Development | Git, GitHub, VS Code |
-| 3D & Modding | Blender, ETS2 modding tools |
+| 3D & Modding | Blender, SCS Tools |
+| Workflow | Git, GitHub, VS Code |
 
 ---
 
-## `04` — Engineering Principles
+## Engineering Focus
 
-I believe good software is not just about making something work.
+I approach development with an emphasis on long-term maintainability and production reliability.
 
-It is about making it work reliably, efficiently and sustainably.
-
-| Principle | Approach |
-|---|---|
-| Performance | Optimize execution, memory and resource usage |
-| Scalability | Design systems that can grow |
-| Reliability | Build robust and maintainable services |
-| Efficiency | Minimize unnecessary processing and network traffic |
-| Architecture | Keep systems structured and modular |
-| User Experience | Build clear and intuitive interfaces |
-| Security | Prioritize protection and controlled access |
+- **Architecture** — Modular, structured and maintainable systems.
+- **Performance** — Efficient resource utilization and optimized execution.
+- **Networking** — Reduced bandwidth consumption and efficient data synchronization.
+- **Infrastructure** — Reliable deployment and self-hosted environments.
+- **Security** — Controlled access, protection and secure integrations.
+- **Scalability** — Systems designed to evolve with their users and requirements.
 
 ---
 
-## `05` — GitHub Overview
+## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roadsanchez&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roadsanchez&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roadsanchez&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117" />
 </p>
 
@@ -204,24 +195,18 @@ It is about making it work reliably, efficiently and sustainably.
 
 ---
 
-## `06` — Contact & Links
+## Connect
 
 <p align="center">
   <a href="https://omnicorestudio.netlify.app/">OmniCore Studio</a> ·
   <a href="https://omnihive.fr/">OmniHive</a> ·
-  <a href="https://hdispatch.eu/">HDispatch</a> ·
-  <a href="https://horizonmp.eu/">HorizonMP</a>
+  <a href="https://horizonmp.eu/">HorizonMP</a> ·
+  <a href="https://hdispatch.eu/">HorizonDispatch</a> ·
+  <a href="https://dhclub.eu/">Dutch Horizon Club</a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/kzGvxDPWzH">OmniHive Discord</a> ·
-  <a href="https://discord.gg/UjHndF87Eh">OmniVtc Discord</a>
-</p>
-
----
-
-<p align="center">
-  <sub>Independent projects. Long-term vision. Continuous engineering.</sub>
+  <sub>Designed, developed and maintained by Road Sanchez.</sub>
   <br/>
-  <strong>Road Sanchez © 2026</strong>
+  <sub>Independent projects · Continuous development · Long-term vision</sub>
 </p>
