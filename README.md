@@ -1,146 +1,171 @@
-# Road Sanchez
+# 🛸 ROAD SANCHEZ — MULTIVERSE DEVELOPER
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0d1117&text=ROAD%20SANCHEZ&fontColor=ffffff&fontSize=52&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20INDEPENDENT%20PROJECTS&descAlignY=67&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:97CE4C,50:00B5CC,100:44281D&height=220&section=header&text=ROAD%20SANCHEZ&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=INDEPENDENT%20DEVELOPER%20%7C%20MULTIVERSE%20ENGINEER&descSize=14&descAlignY=58" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/roadsanchez"><img src="https://img.shields.io/badge/GitHub-Road%20Sanchez-161b22?style=flat-square&logo=github" /></a>
-  <a href="https://omnicorestudio.netlify.app/"><img src="https://img.shields.io/badge/Studio-OmniCore-6e56cf?style=flat-square" /></a>
-  <a href="https://horizonmp.eu/"><img src="https://img.shields.io/badge/Project-HorizonMP-238636?style=flat-square" /></a>
+  <img src="https://img.shields.io/badge/DIMENSION-C--137-97CE4C?style=for-the-badge&labelColor=111827" />
+  <img src="https://img.shields.io/badge/STATUS-EXPLORING%20THE%20MULTIVERSE-00B5CC?style=for-the-badge&labelColor=111827" />
+  <img src="https://img.shields.io/badge/CLASS-ENGINEER-9B59B6?style=for-the-badge&labelColor=111827" />
 </p>
 
 <p align="center">
-  <samp>Independent developer building software, platforms and digital ecosystems.</samp>
+  <i>"Wubba Lubba Dub Dub!"</i>
+  <br/>
+  <strong>Building things across dimensions, one project at a time.</strong>
 </p>
 
 ---
 
-## Overview
+# 🧪 01. THE SCIENTIST BEHIND THE PORTAL
 
-I'm an independent developer working on software products, web platforms, automation systems and digital infrastructure.
+**Hey, I'm Road Sanchez.**
 
-My work spans multiple domains, from Discord applications and backend engineering to multiplayer networking, trucking platforms and game modding.
+Independent developer, infrastructure enthusiast and creator of digital ecosystems.
 
-I enjoy building complete systems: designing their architecture, developing their core functionality, integrating services and maintaining the infrastructure behind them.
+Like Rick Sanchez, I enjoy experimenting, breaking things, rebuilding them and turning ambitious ideas into functional products.
 
-Currently developing and maintaining several independent projects under the **OmniCore** and **Horizon** ecosystems.
+My laboratory isn't limited to one dimension. I work across multiple environments, developing applications, platforms, automation systems, multiplayer technologies and custom game modifications.
+
+### Current research fields
+
+- 🧬 Backend engineering & API development
+- 🛸 Web applications & digital platforms
+- 🤖 Discord bots & automation
+- ⚙️ Infrastructure & self-hosting
+- 🌌 Multiplayer networking & synchronization
+- 🚛 Truck simulation & game modding
 
 ---
 
-## Projects
+# 🌌 02. THE MULTIVERSE PROJECT ARCHIVE
 
-A collection of independent projects, products and communities.
+Six projects. Six different dimensions. One laboratory.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / OmniHive
+<h3>🛡️ DIMENSION 01 — OMNIHIVE</h3>
 
-**Discord Security & Moderation**
+**Discord Security Laboratory**
 
-A Discord protection and moderation platform focused on server security, intelligent detection and automated community management.
+A security and moderation platform designed to protect Discord communities against malicious activity.
 
 - Anti-raid / Anti-nuke
 - Anti-spam protection
 - Account detection
 - Advanced moderation
 - Security monitoring
+- Twitch integrations
 
-[Website](https://omnihive.fr/) · [Documentation](https://omnihive.fr/docs) · [Discord](https://discord.gg/kzGvxDPWzH)
+<p>
+<a href="https://omnihive.fr/">🌐 Website</a> ·
+<a href="https://omnihive.fr/docs">📚 Docs</a> ·
+<a href="https://discord.gg/kzGvxDPWzH">💬 Discord</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / OmniLab
+<h3>🧪 DIMENSION 02 — OMNILAB</h3>
 
-**Development & Testing Laboratory**
+**Experimental Development Laboratory**
 
-The experimental environment behind the OmniCore Studio ecosystem.
+The experimental environment of OmniCore Studio.
 
-Used for development, testing, validation and experimentation before production deployment.
+A place for testing, prototyping, developing and validating new technologies before production.
 
-- Feature development
-- Testing environments
-- Integration validation
-- Quality assurance
-- Technical experimentation
+- Experimental development
+- Feature testing
+- API integration
+- Technical research
+- Quality validation
 
-[OmniCore Studio](https://omnicorestudio.netlify.app/)
+<p>
+<a href="https://omnicorestudio.netlify.app/">🌐 OmniCore Studio</a>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / RoadMods
+<h3>🚛 DIMENSION 03 — ROADMODS</h3>
 
-**Euro Truck Simulator 2 Modding**
+**ETS2 Modification Workshop**
 
-A modding project focused on creating, modifying and developing content for Euro Truck Simulator 2.
+A dedicated workshop for creating and developing modifications for Euro Truck Simulator 2.
 
 - Truck customization
 - 3D modelling
 - Vehicle configurations
-- Accessories and components
-- SCS game assets and formats
+- Custom accessories
+- SCS asset development
+- Blender workflows
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / HorizonMP
+<h3>🌐 DIMENSION 04 — HORIZONMP</h3>
 
-**Euro Truck Simulator 2 Multiplayer**
+**Multiplayer Universe — ETS2**
 
 An independent multiplayer platform designed to bring a complete online experience to Euro Truck Simulator 2.
 
 - Real-time player synchronization
 - Multiplayer networking
-- Dedicated server infrastructure
+- Dedicated game servers
 - Player and vehicle management
 - VTC and event systems
-- Network performance optimization
+- Network optimization
 
-[Website](https://horizonmp.eu/) · [GitHub](https://github.com/roadsanchez/HorizonMP)
+<p>
+<a href="https://horizonmp.eu/">🌐 Website</a> ·
+<a href="https://github.com/roadsanchez/HorizonMP">💻 Repository</a>
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 05 / HorizonDispatch
+<h3>📦 DIMENSION 05 — HORIZONDISPATCH</h3>
 
-**Trucking & Dispatch Ecosystem**
+**Trucking Operations Universe**
 
-A digital platform focused on trucking operations, dispatch management and connected services.
+A digital ecosystem dedicated to dispatch operations, trucking services and connected platforms.
 
 - Dispatch management
 - Driver-oriented services
 - Community integrations
-- Transport ecosystem
-- Connected tools and services
+- Transport tools
+- Connected services
+- Digital infrastructure
 
-[Website](https://hdispatch.eu/)
+<p>
+<a href="https://hdispatch.eu/">🌐 Website</a>
+</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 06 / Dutch Horizon Club
+<h3>🚚 DIMENSION 06 — DUTCH HORIZON CLUB</h3>
 
-**Virtual Trucking Company**
+**Virtual Trucking Community**
 
-A virtual trucking community operating in the Euro Truck Simulator 2 ecosystem.
-
-Focused on community building, convoy organization and virtual transport operations.
+A virtual trucking company and community operating in the Euro Truck Simulator 2 universe.
 
 - Convoy organization
-- Community management
-- Virtual trucking
 - Driver coordination
+- Community management
+- Virtual transport operations
 - Community events
 
-[Website](https://dhclub.eu/)
+<p>
+<a href="https://dhclub.eu/">🌐 Website</a>
+</p>
 
 </td>
 </tr>
@@ -148,65 +173,93 @@ Focused on community building, convoy organization and virtual transport operati
 
 ---
 
-## Technology
+# ⚗️ 03. RICK'S ENGINEERING LABORATORY
+
+Technologies powering the experiments.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,ejs,mongodb,mysql,redis,discord,linux,docker,nginx,cloudflare,proxmox,git,github,vscode,blender&perline=9" />
 </p>
 
-| Category | Stack |
+| Laboratory | Technology |
 |:--|:--|
-| Languages | JavaScript, HTML, CSS |
-| Runtime | Node.js |
+| Programming | JavaScript, Node.js |
 | Backend | REST APIs, Discord.js |
+| Frontend | HTML, CSS, EJS |
 | Databases | MongoDB, Mongoose, MySQL, MariaDB |
-| Frontend | EJS, HTML, CSS |
 | Infrastructure | Linux, Docker, Proxmox |
 | Networking | TCP, UDP, HTTP |
 | Deployment | Cloudflare, Nginx |
-| 3D & Modding | Blender, SCS Tools |
-| Workflow | Git, GitHub, VS Code |
+| 3D Engineering | Blender, SCS Tools |
+| Version Control | Git, GitHub |
 
 ---
 
-## Engineering Focus
+# 🛰️ 04. THE CITadel — ENGINEERING PROTOCOLS
 
-I approach development with an emphasis on long-term maintainability and production reliability.
+Every dimension requires a reliable infrastructure.
 
-- **Architecture** — Modular, structured and maintainable systems.
-- **Performance** — Efficient resource utilization and optimized execution.
-- **Networking** — Reduced bandwidth consumption and efficient data synchronization.
-- **Infrastructure** — Reliable deployment and self-hosted environments.
-- **Security** — Controlled access, protection and secure integrations.
-- **Scalability** — Systems designed to evolve with their users and requirements.
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roadsanchez&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roadsanchez&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=roadsanchez&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true" />
-</p>
+| Protocol | Objective |
+|:--|:--|
+| ⚡ Performance | Efficient resource utilization |
+| 🌐 Networking | Minimize bandwidth consumption |
+| 🔒 Security | Protect systems and services |
+| 🧬 Architecture | Modular and maintainable software |
+| 🚀 Scalability | Prepare for future expansion |
+| 🛠️ Reliability | Build production-ready systems |
 
 ---
 
-## Connect
+# 📊 05. DEVELOPER MULTIVERSE STATISTICS
 
 <p align="center">
-  <a href="https://omnicorestudio.netlify.app/">OmniCore Studio</a> ·
-  <a href="https://omnihive.fr/">OmniHive</a> ·
-  <a href="https://horizonmp.eu/">HorizonMP</a> ·
-  <a href="https://hdispatch.eu/">HorizonDispatch</a> ·
-  <a href="https://dhclub.eu/">Dutch Horizon Club</a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roadsanchez&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=97CE4C&icon_color=00B5CC&text_color=ffffff" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roadsanchez&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=97CE4C&text_color=ffffff" />
 </p>
 
 <p align="center">
-  <sub>Designed, developed and maintained by Road Sanchez.</sub>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=roadsanchez&bg_color=0d1117&color=97CE4C&line=00B5CC&point=ffffff&area=true&hide_border=true" />
+</p>
+
+---
+
+# 🛸 06. INTERDIMENSIONAL COMMUNICATION
+
+Need to contact the scientist?
+
+<p align="center">
+  <a href="https://omnicorestudio.netlify.app/">
+    <img src="https://img.shields.io/badge/OMNICORE%20STUDIO-97CE4C?style=for-the-badge&logo=googlechrome&logoColor=111827" />
+  </a>
+  <a href="https://omnihive.fr/">
+    <img src="https://img.shields.io/badge/OMNIHIVE-00B5CC?style=for-the-badge&logo=discord&logoColor=111827" />
+  </a>
+  <a href="https://horizonmp.eu/">
+    <img src="https://img.shields.io/badge/HORIZONMP-9B59B6?style=for-the-badge&logo=steam&logoColor=ffffff" />
+  </a>
+  <a href="https://hdispatch.eu/">
+    <img src="https://img.shields.io/badge/HORIZONDISPATCH-F39C12?style=for-the-badge&logo=googlemaps&logoColor=111827" />
+  </a>
+  <a href="https://dhclub.eu/">
+    <img src="https://img.shields.io/badge/DUTCH%20HORIZON%20CLUB-E74C3C?style=for-the-badge&logo=truck&logoColor=ffffff" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/kzGvxDPWzH">OmniHive Discord</a> ·
+  <a href="https://discord.gg/UjHndF87Eh">OmniVtc Discord</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:44281D,50:00B5CC,100:97CE4C&height=120&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <strong>WUBBA LUBBA DUB DUB!</strong>
   <br/>
-  <sub>Independent projects · Continuous development · Long-term vision</sub>
+  <sub>Exploring dimensions. Building systems. Breaking boundaries.</sub>
+  <br/><br/>
+  <sub>© 2026 Road Sanchez · All dimensions reserved.</sub>
 </p>
